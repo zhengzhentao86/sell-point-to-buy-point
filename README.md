@@ -1,4 +1,28 @@
-# 卖点转买点 · 使用说明（学员版）
+# 卖点转买点 S1｜提炼购买理由
+
+把参数和功能翻译成用户在意的好处，标出证据、优先级和拍法。
+
+[郑镇涛 AI 电商技能库](https://zhengzhentao86.github.io/ai-ecommerce-skills/) · [在线示例](https://zhengzhentao86.github.io/ai-ecommerce-skills/sell-point-to-buy-point.html) · [English](README_EN.md) · [下载技能包](https://github.com/zhengzhentao86/sell-point-to-buy-point/releases/latest/download/sell-point-to-buy-point.zip)
+
+## 这样开始
+
+商品主图、详情页、评价或产品参数，至少提供一项。
+
+> 这款杯子能单手开盖。帮我把卖点翻译成购买理由，别虚构功能。
+
+**教学示例**　功能是按键开盖。买点是另一只手拎着包也能喝水。拍一个固定机位，让拎包的手始终入镜。
+
+```bash
+npx skills add zhengzhentao86/sell-point-to-buy-point --skill sell-point-to-buy-point
+```
+
+[安装说明](docs/INSTALLATION.md) · [案例](docs/EXAMPLES.md) · [常见问题](docs/FAQ.md) · [场景选择](docs/USE-CASES.md)
+
+相关技能　[人群挖掘 S2](https://github.com/zhengzhentao86/persona-mining-skill) · [抖音电商内容策略 S1–S4](https://github.com/zhengzhentao86/douyin-content-strategy-skill)
+
+**许可**　本仓库公开可见，未提供独立的开源许可证。商用、改编或再分发前请向作者确认授权。
+
+---
 
 > 一句话：**把商家的商品资料，变成一张"抖音视频怎么拍"的作业单。** 你只需要会传文件、会说话，剩下的 AI 帮你干。
 
@@ -18,7 +42,7 @@
 
 ## 二、怎么安装？（一次性，5 分钟）
 
-> **先下载安装包**：[点击下载 sell-point-to-buy-point.zip](https://github.com/zhengzhentao86/sell-point-to-buy-point/releases/download/v1.0.0/sell-point-to-buy-point.zip)（约 1M，GitHub 官方链接）
+> **先下载安装包**：[点击下载 sell-point-to-buy-point.zip](https://github.com/zhengzhentao86/sell-point-to-buy-point/releases/latest/download/sell-point-to-buy-point.zip)（GitHub 官方链接）
 
 1. 拿到压缩包 `sell-point-to-buy-point.zip`，双击解压，得到一个文件夹 `sell-point-to-buy-point`
 2. 把这个文件夹，**整个**放进你的 skills 文件夹
@@ -101,5 +125,3 @@ A：能。你只需要会两件事：上传文件、打字。判断和排序都�
 由抖音电商认证讲师郑镇涛免费开源-联系小助理7838053（微信）学习 AI 电商
 
 AI 电商知识库：[AI+电商实战经验分享（11月最新版）](https://bvvp9yto7k.feishu.cn/wiki/ZIbrwShfkirvVok3hIHcUz5nnTc)
-
-安装后第 1 次使用、以及之后每满 10 次使用，豆包会自动播报以上来源信息。
